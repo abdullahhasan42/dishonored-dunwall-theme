@@ -1,10 +1,10 @@
 # Dishonored - Dunwall
 
-[![Get the plugin](https://img.shields.io/badge/Get_the-Dunwall_plugin-6b5530)](https://github.com/YOUR-USERNAME/dishonored-dunwall-plugin)
+[![Get the plugin](https://img.shields.io/badge/Get_the-Dunwall_plugin-6b5530)](https://github.com/SentientShawarma/dishonored-dunwall-plugin)
 
 A dark, painted look for Obsidian, inspired by the city of Dunwall in Dishonored.
 
-The theme sets the look. The [Dishonored - Dunwall plugin](https://github.com/YOUR-USERNAME/dishonored-dunwall-plugin) adds the camp screen and its features. Install both to get the full theme.
+The theme sets the look. The [Dishonored - Dunwall plugin](https://github.com/SentientShawarma/dishonored-dunwall-plugin) adds the camp screen and its features. Install both to get the full theme.
 
 ![Dishonored - Dunwall](preview.png)
 
@@ -16,7 +16,7 @@ The theme sets the look. The [Dishonored - Dunwall plugin](https://github.com/YO
 ## Install
 
 1. Install and enable Style Settings from Community plugins.
-2. Install and enable the [Dishonored - Dunwall plugin](https://github.com/YOUR-USERNAME/dishonored-dunwall-plugin). The camp screen needs it.
+2. Install and enable the [Dishonored - Dunwall plugin](https://github.com/SentientShawarma/dishonored-dunwall-plugin). The camp screen needs it.
 3. Go to Settings, then Appearance, and set the CSS theme to Dishonored - Dunwall.
 
 ## Theme only or with the plugin
@@ -53,7 +53,7 @@ To add your own picture:
 
 ## Notes
 
-The camp screen needs the [Dishonored - Dunwall plugin](https://github.com/YOUR-USERNAME/dishonored-dunwall-plugin). The theme on its own styles the editor, the file explorer, the tabs, and the menus.
+The camp screen needs the [Dishonored - Dunwall plugin](https://github.com/SentientShawarma/dishonored-dunwall-plugin). The theme on its own styles the editor, the file explorer, the tabs, and the menus.
 
 ## License and fonts
 
