@@ -1,0 +1,1032 @@
+/* @settings
+
+name: Dishonored - Dunwall
+id: dishonored-dunwall
+settings:
+    -
+        id: dishonored-colors
+        title: Colors
+        type: heading
+        level: 2
+    -
+        id: dishonored-bone
+        title: Bone
+        desc: Body text.
+        type: variable-color
+        format: hex
+        default: '#e6d9c6'
+    -
+        id: dishonored-brass
+        title: Brass
+        desc: Second-level headings and the status rail.
+        type: variable-color
+        format: hex
+        default: '#a68448'
+    -
+        id: dishonored-amber
+        title: Amber
+        desc: Third-level headings and links.
+        type: variable-color
+        format: hex
+        default: '#e0a04a'
+    -
+        id: dishonored-ink
+        title: Ink
+        desc: The dark ground behind the workspace.
+        type: variable-color
+        format: hex
+        default: '#101614'
+    -
+        id: dishonored-painting
+        title: Painting
+        type: heading
+        level: 2
+    -
+        id: dishonored-camp-folder
+        title: Painting folder
+        desc: Vault folder that holds the picture. Leave blank for the vault root. Example, Wallpapers.
+        type: variable-text
+        default: ""
+    -
+        id: dishonored-camp-file
+        title: Painting file
+        desc: File name inside that folder, such as night.jpg.
+        type: variable-text
+        default: ""
+    -
+        id: dishonored-camp-opacity
+        title: Painting opacity
+        desc: How solid the camp picture is. Lower it to read the words, then bring it back.
+        type: variable-number-slider
+        default: 0.8
+        min: 0.2
+        max: 1
+        step: 0.01
+    -
+        id: dishonored-buttons
+        title: Camp buttons
+        type: heading
+        level: 2
+    -
+        id: dishonored-heart-show
+        title: Show The Heart
+        desc: Turn this off to hide the word. The others close the gap, and turning it on puts The Heart back in its place.
+        type: class-toggle
+        default: true
+    -
+        id: dishonored-heart-label
+        title: The Heart label
+        desc: The word on the painting. The action stays the same.
+        type: variable-text
+        default: "The Heart"
+    -
+        id: dishonored-heart-type
+        title: The Heart opens
+        type: variable-select
+        default: command
+        options:
+            - note
+            - folder
+            - command
+    -
+        id: dishonored-heart-target
+        title: The Heart target
+        desc: Opens the quick switcher. Change the type and target to point somewhere else. Clear the target to restore this.
+        type: variable-text
+        default: "switcher:open"
+    -
+        id: dishonored-map-show
+        title: Show The Map
+        desc: Turn this off to hide the word. The others close the gap, and turning it on puts The Map back in its place.
+        type: class-toggle
+        default: true
+    -
+        id: dishonored-map-label
+        title: The Map label
+        desc: The word on the painting. The action stays the same.
+        type: variable-text
+        default: "The Map"
+    -
+        id: dishonored-map-type
+        title: The Map opens
+        type: variable-select
+        default: command
+        options:
+            - note
+            - folder
+            - command
+    -
+        id: dishonored-map-target
+        title: The Map target
+        desc: Opens the graph. Change the type and target to point somewhere else. Clear the target to restore this.
+        type: variable-text
+        default: "graph:open"
+    -
+        id: dishonored-journal-show
+        title: Show The Journal
+        desc: Turn this off to hide the word. The others close the gap, and turning it on puts The Journal back in its place.
+        type: class-toggle
+        default: true
+    -
+        id: dishonored-journal-label
+        title: The Journal label
+        desc: The word on the painting. The action stays the same.
+        type: variable-text
+        default: "The Journal"
+    -
+        id: dishonored-journal-type
+        title: The Journal opens
+        type: variable-select
+        default: command
+        options:
+            - note
+            - folder
+            - command
+    -
+        id: dishonored-journal-target
+        title: The Journal target
+        desc: Opens today's daily note. Change the type and target to point somewhere else. Clear the target to restore this.
+        type: variable-text
+        default: "daily-notes:goto-today"
+    -
+        id: dishonored-mark-show
+        title: Show The Mark
+        desc: Turn this off to hide the word. The others close the gap, and turning it on puts The Mark back in its place.
+        type: class-toggle
+        default: true
+    -
+        id: dishonored-mark-label
+        title: The Mark label
+        desc: The word on the painting. The action stays the same.
+        type: variable-text
+        default: "The Mark"
+    -
+        id: dishonored-mark-type
+        title: The Mark opens
+        type: variable-select
+        default: command
+        options:
+            - note
+            - folder
+            - command
+    -
+        id: dishonored-mark-target
+        title: The Mark target
+        desc: Opens the command palette. Change the type and target to point somewhere else. Clear the target to restore this.
+        type: variable-text
+        default: "command-palette:open"
+    -
+        id: dishonored-ledger-show
+        title: Show The Ledger
+        desc: Turn this off to hide the word. The others close the gap, and turning it on puts The Ledger back in its place.
+        type: class-toggle
+        default: true
+    -
+        id: dishonored-ledger-label
+        title: The Ledger label
+        desc: The word on the painting. The action stays the same.
+        type: variable-text
+        default: "The Ledger"
+    -
+        id: dishonored-ledger-type
+        title: The Ledger opens
+        type: variable-select
+        default: note
+        options:
+            - note
+            - folder
+            - command
+    -
+        id: dishonored-ledger-target
+        title: The Ledger target
+        desc: Does nothing until a note, folder, or command is set, you could point it to your financials folder
+        type: variable-text
+        default: ""
+    -
+        id: dishonored-contract-show
+        title: Show The Contract
+        desc: Turn this off to hide the word. The others close the gap, and turning it on puts The Contract back in its place.
+        type: class-toggle
+        default: true
+    -
+        id: dishonored-contract-label
+        title: The Contract label
+        desc: The word on the painting. The action stays the same.
+        type: variable-text
+        default: "The Contract"
+    -
+        id: dishonored-contract-type
+        title: The Contract opens
+        type: variable-select
+        default: note
+        options:
+            - note
+            - folder
+            - command
+    -
+        id: dishonored-contract-target
+        title: The Contract target
+        desc: Does nothing until a note, folder, or command is set, you could point it to your work folder
+        type: variable-text
+        default: ""
+    -
+        id: dishonored-note-wash
+        title: Painting behind notes
+        desc: A faint copy of that painting along the bottom of a note, with a soft fade toward the top.
+        type: class-toggle
+        default: true
+    -
+        id: dishonored-wash-opacity
+        title: Note painting strength
+        desc: How visible the painting is behind a note. One tenth is the quiet default.
+        type: variable-number-slider
+        default: 0.1
+        min: 0
+        max: 0.4
+        step: 0.01
+    -
+        id: dishonored-smoke
+        title: Smoke
+        desc: How thick the fog is across the camp.
+        type: variable-number-slider
+        default: 0.6
+        min: 0
+        max: 0.8
+        step: 0.01
+    -
+        id: dishonored-smoke-speed
+        title: Smoke speed
+        desc: How fast the fog crosses the camp. One is the usual pace. Higher is faster.
+        type: variable-number-slider
+        default: 1
+        min: 0.25
+        max: 3
+        step: 0.05
+    -
+        id: still-air
+        title: Still air
+        desc: On holds the smoke still. Off lets the steam keep moving.
+        type: class-toggle
+        default: false
+
+*/
+
+@font-face {
+	font-family: "Dishonored Display";
+	src: url("fonts/vidaloka-400.woff2") format("woff2");
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Dishonored Read";
+	src: url("fonts/vidaloka-400.woff2") format("woff2");
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Dishonored Read";
+	src: url("fonts/vidaloka-400.woff2") format("woff2");
+	font-weight: 400;
+	font-style: italic;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Dishonored Sign";
+	src: url("fonts/fjalla-one-400.woff2") format("woff2");
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+body {
+	--dishonored-ink: #101614;
+	--dishonored-ink-2: #1a2420;
+	--dishonored-paper: #2a332e;
+	--dishonored-bone: #e6d9c6;
+	--dishonored-bone-dim: #b7aa98;
+	--dishonored-faint: #8d8274;
+	--dishonored-brass: #a68448;
+	--dishonored-brass-soft: rgba(166, 132, 72, 0.45);
+	--dishonored-amber: #e0a04a;
+	--dishonored-teal: #3d6b66;
+	--dishonored-display: "Dishonored Display", Vidaloka, Palatino, "Palatino Linotype", serif;
+	--dishonored-sign: "Dishonored Sign", "Fjalla One", Impact, sans-serif;
+	--dishonored-read: "Dishonored Display", Vidaloka, Palatino, "Palatino Linotype", serif;
+	--dishonored-warm: #fff6e8;
+	--dishonored-title: #f4efe4;
+	--dishonored-camp-image: none;
+	--dishonored-camp-opacity: 0.8;
+	--dishonored-wash-opacity: 0.1;
+	--dishonored-smoke: 0.6;
+	--dishonored-smoke-speed: 1;
+	--dishonored-mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
+
+	--background-primary: var(--dishonored-paper);
+	--background-primary-alt: var(--dishonored-ink-2);
+	--background-secondary: var(--dishonored-ink);
+	--background-secondary-alt: #0c100e;
+	--background-modifier-hover: rgba(224, 160, 74, 0.12);
+	--background-modifier-active-hover: rgba(224, 160, 74, 0.18);
+	--background-modifier-border: rgba(166, 132, 72, 0.28);
+	--background-modifier-border-hover: var(--dishonored-brass);
+	--background-modifier-border-focus: var(--dishonored-amber);
+	--text-normal: var(--dishonored-bone);
+	--text-muted: var(--dishonored-bone-dim);
+	--text-faint: var(--dishonored-faint);
+	--text-accent: var(--dishonored-amber);
+	--text-accent-hover: #f2c98a;
+	--text-on-accent: #14110c;
+	--text-selection: rgba(224, 160, 74, 0.28);
+	--interactive-accent: var(--dishonored-brass);
+	--interactive-accent-hover: var(--dishonored-amber);
+	--interactive-normal: var(--dishonored-bone-dim);
+	--interactive-hover: var(--dishonored-amber);
+	--caret-color: var(--dishonored-amber);
+	--link-color: var(--dishonored-amber);
+	--link-color-hover: #f2c98a;
+	--link-unresolved-color: #c4785a;
+	--tag-color: var(--dishonored-teal);
+	--tag-background: rgba(61, 107, 102, 0.22);
+	--titlebar-background: var(--dishonored-ink);
+	--titlebar-text-color: var(--dishonored-bone);
+	--tab-text-color: var(--dishonored-bone-dim);
+	--tab-text-color-active: var(--dishonored-bone);
+	--tab-background-active: #24302b;
+	--divider-color: rgba(166, 132, 72, 0.22);
+	--ribbon-background: var(--dishonored-ink);
+	--nav-item-color: var(--dishonored-bone);
+	--nav-item-color-hover: var(--dishonored-warm);
+	--nav-item-color-active: var(--dishonored-warm);
+	--nav-item-background-hover: transparent;
+	--nav-item-background-active: transparent;
+	--font-text: var(--dishonored-read);
+	--font-text-theme: var(--dishonored-read);
+	--font-interface: var(--dishonored-read);
+	--font-interface-theme: var(--dishonored-read);
+	--font-monospace: var(--dishonored-mono);
+	--font-monospace-theme: var(--dishonored-mono);
+	--h1-font: var(--dishonored-display);
+	--h2-font: var(--dishonored-display);
+	--h3-font: var(--dishonored-display);
+	--h4-font: var(--dishonored-display);
+	--h5-font: var(--dishonored-display);
+	--h6-font: var(--dishonored-display);
+	--h1-color: var(--dishonored-title);
+	--h2-color: var(--dishonored-brass);
+	--h3-color: var(--dishonored-amber);
+	--h4-color: var(--dishonored-faint);
+	--h5-color: var(--dishonored-faint);
+	--h6-color: var(--dishonored-faint);
+	--inline-title-weight: 400;
+	--radius-s: 0px;
+	--radius-m: 0px;
+	--radius-l: 0px;
+	--input-radius: 0px;
+	--tab-radius-active: 0px;
+	--checkbox-radius: 0px;
+	--modal-border-color: var(--dishonored-brass-soft);
+	color: var(--dishonored-bone);
+	font-family: var(--dishonored-read);
+	font-synthesis: none;
+	background: var(--dishonored-ink);
+	color-scheme: dark;
+}
+
+body .dishonored-art {
+	background-image: var(--dishonored-camp-image);
+	opacity: var(--dishonored-camp-opacity, 0.8);
+}
+
+.theme-light {
+	--dishonored-ink: #d7cbb8;
+	--dishonored-ink-2: #cfc2ad;
+	--dishonored-paper: #f3eadc;
+	--dishonored-bone: #241c14;
+	--dishonored-bone-dim: #5c5146;
+	--dishonored-faint: #7a6e62;
+	--dishonored-title: #241c14;
+	--background-primary: var(--dishonored-paper);
+	--background-primary-alt: #e7dccb;
+	--background-secondary: var(--dishonored-ink);
+	--background-secondary-alt: #cbbda8;
+	--text-normal: var(--dishonored-bone);
+	--text-muted: var(--dishonored-bone-dim);
+	--text-faint: var(--dishonored-faint);
+	--titlebar-background: #cbbda8;
+	--titlebar-text-color: #241c14;
+	--tab-background-active: #f7f1e6;
+	--ribbon-background: #cbbda8;
+	color-scheme: light;
+}
+
+body::after {
+	content: "";
+	position: fixed;
+	inset: 0;
+	z-index: 30;
+	pointer-events: none;
+	background:
+		radial-gradient(ellipse at center, transparent 58%, rgba(0, 0, 0, 0.38) 100%),
+		linear-gradient(90deg, rgba(150, 160, 154, 0.08), transparent 14%, transparent 86%, rgba(150, 160, 154, 0.08));
+}
+
+.status-bar {
+	position: relative;
+	overflow: hidden;
+	font-family: var(--dishonored-sign);
+	letter-spacing: 0.14em;
+	font-size: 11px;
+	background: #14110e;
+	border-top: 1px solid var(--dishonored-brass);
+	box-shadow: inset 0 1px 0 rgba(232, 208, 150, 0.35);
+}
+
+.status-bar::before {
+	content: "";
+	position: absolute;
+	left: 0;
+	right: 0;
+	top: 0;
+	bottom: 0;
+	pointer-events: none;
+	background-image: radial-gradient(circle at center, #c4a15a 1px, transparent 1.35px);
+	background-size: 28px 100%;
+	background-repeat: repeat-x;
+	opacity: 0.8;
+}
+
+.workspace-ribbon,
+.side-dock-ribbon {
+	background: var(--dishonored-ink);
+	border-right: 1px solid rgba(166, 132, 72, 0.18);
+}
+
+.workspace-ribbon .clickable-icon:hover,
+.side-dock-ribbon-action:hover,
+.clickable-icon:hover {
+	color: var(--dishonored-amber);
+}
+
+.workspace-tab-header {
+	border-radius: 0;
+	clip-path: polygon(7px 0, calc(100% - 7px) 0, 100% 7px, 100% 100%, 0 100%, 0 7px);
+}
+
+.workspace-tab-header.is-active {
+	box-shadow: inset 0 -2px 0 var(--dishonored-brass);
+}
+
+.workspace-tab-header-inner-title,
+.view-header-title {
+	font-family: var(--dishonored-sign);
+	letter-spacing: 0.06em;
+}
+
+.view-header {
+	border-bottom: 1px solid var(--dishonored-brass-soft);
+	background: var(--dishonored-ink-2);
+}
+
+.nav-folder-title,
+.nav-file-title {
+	position: relative;
+	overflow: hidden;
+	border-radius: 0;
+	background-color: transparent;
+}
+
+.nav-folder-title:hover,
+.nav-file-title:hover,
+.nav-folder-title.is-active,
+.nav-file-title.is-active {
+	background-color: transparent;
+}
+
+.nav-folder-title-content,
+.nav-file-title-content {
+	position: relative;
+	z-index: 1;
+	display: inline-block;
+	transform-origin: left center;
+	transition: transform 160ms ease, color 160ms ease;
+}
+
+.nav-folder-title-content {
+	font-family: var(--dishonored-read);
+	font-size: 0.92em;
+	font-weight: 400;
+	font-synthesis: none;
+	letter-spacing: 0.01em;
+	text-transform: capitalize;
+	color: var(--dishonored-bone);
+}
+
+.nav-file-title-content {
+	font-family: var(--dishonored-read);
+	font-weight: 400;
+	font-synthesis: none;
+	letter-spacing: 0.01em;
+	text-transform: capitalize;
+	color: var(--dishonored-bone);
+}
+
+.nav-folder-title-content::before,
+.nav-file-title-content::before {
+	content: "";
+	position: absolute;
+	z-index: -1;
+	left: -0.2em;
+	right: -0.35em;
+	top: 0.18em;
+	bottom: 0.08em;
+	background: rgba(244, 236, 220, 0.18);
+	clip-path: polygon(2% 30%, 98% 0%, 100% 70%, 6% 100%, 0% 42%);
+	opacity: 0;
+	transform: scaleX(0.6);
+	transform-origin: left center;
+	pointer-events: none;
+	transition: opacity 140ms ease, transform 160ms ease, background-color 140ms ease;
+}
+
+.nav-folder-title:hover .nav-folder-title-content,
+.nav-file-title:hover .nav-file-title-content {
+	color: var(--dishonored-warm);
+	transform: scale(1.06);
+}
+
+.nav-folder-title:hover .nav-folder-title-content::before,
+.nav-file-title:hover .nav-file-title-content::before,
+.nav-folder-title:focus-within .nav-folder-title-content::before,
+.nav-file-title:focus-within .nav-file-title-content::before {
+	opacity: 1;
+	transform: scaleX(1);
+}
+
+.nav-file-title.is-active .nav-file-title-content,
+.nav-folder-title.is-active .nav-folder-title-content {
+	color: var(--dishonored-warm);
+	transform: none;
+}
+
+.nav-file-title.is-active .nav-file-title-content::before,
+.nav-folder-title.is-active .nav-folder-title-content::before {
+	opacity: 1;
+	transform: none;
+	background: rgba(166, 124, 62, 0.5);
+	clip-path: polygon(0 16%, 100% 4%, 97% 100%, 3% 82%);
+}
+
+.nav-file-title.is-active:hover .nav-file-title-content,
+.nav-folder-title.is-active:hover .nav-folder-title-content {
+	transform: none;
+}
+
+.nav-file-title:active .nav-file-title-content,
+.nav-folder-title:active .nav-folder-title-content {
+	color: #ffffff;
+	transform: scale(0.96);
+}
+
+.nav-file-title:active .nav-file-title-content::before,
+.nav-folder-title:active .nav-folder-title-content::before {
+	opacity: 1;
+	transform: scaleX(1);
+	background: rgba(196, 154, 78, 0.62);
+}
+
+.nav-file-title[data-path$=".md"] .nav-file-title-content::after,
+.nav-file-title[data-path$=".canvas"] .nav-file-title-content::after,
+.nav-file-title[data-path$=".base"] .nav-file-title-content::after {
+	margin-left: 0.55em;
+	font-family: var(--dishonored-read);
+	font-size: 0.62em;
+	font-weight: 400;
+	font-synthesis: none;
+	letter-spacing: 0.01em;
+	text-transform: capitalize;
+	color: var(--dishonored-brass);
+	opacity: 0.55;
+}
+
+.nav-file-title[data-path$=".md"] .nav-file-title-content::after {
+	content: "md";
+}
+
+.nav-file-title[data-path$=".canvas"] .nav-file-title-content::after {
+	content: "map";
+}
+
+.nav-file-title[data-path$=".base"] .nav-file-title-content::after {
+	content: "table";
+}
+
+.nav-file-title.is-active[data-path$=".md"] .nav-file-title-content::after,
+.nav-file-title.is-active[data-path$=".canvas"] .nav-file-title-content::after,
+.nav-file-title.is-active[data-path$=".base"] .nav-file-title-content::after {
+	color: var(--dishonored-brass);
+}
+
+.nav-folder.mod-root > .nav-folder-title {
+	border-bottom: 1px solid var(--dishonored-brass-soft);
+	margin-bottom: 0.35rem;
+}
+
+.nav-folder.mod-root > .nav-folder-title .nav-folder-title-content {
+	letter-spacing: 0.01em;
+}
+
+.collapse-icon {
+	color: var(--dishonored-brass);
+	transition: opacity 160ms ease;
+}
+
+.nav-folder.is-collapsed > .nav-folder-title .collapse-icon {
+	opacity: 0.45;
+}
+
+.inline-title,
+.markdown-preview-view h1,
+.markdown-rendered h1,
+.cm-header-1 {
+	font-family: var(--dishonored-display);
+	font-weight: 400;
+	font-synthesis: none;
+	color: var(--dishonored-title);
+	letter-spacing: 0.04em;
+	text-shadow: 0 1px 0 rgba(0, 0, 0, 0.65);
+	border-bottom: 1px solid var(--dishonored-brass-soft);
+	padding-bottom: 0.15em;
+}
+
+.markdown-preview-view h2,
+.markdown-rendered h2,
+.cm-header-2 {
+	font-family: var(--dishonored-display);
+	font-weight: 400;
+	font-synthesis: none;
+	color: var(--dishonored-brass);
+	letter-spacing: 0.03em;
+}
+
+.markdown-preview-view h3,
+.markdown-rendered h3,
+.cm-header-3 {
+	font-family: var(--dishonored-display);
+	font-weight: 400;
+	font-synthesis: none;
+	color: var(--dishonored-amber);
+	letter-spacing: 0.03em;
+}
+
+.markdown-preview-view h4,
+.markdown-preview-view h5,
+.markdown-preview-view h6,
+.markdown-rendered h4,
+.markdown-rendered h5,
+.markdown-rendered h6,
+.cm-header-4,
+.cm-header-5,
+.cm-header-6 {
+	font-family: var(--dishonored-display);
+	color: var(--dishonored-faint);
+	letter-spacing: 0.04em;
+}
+
+.markdown-preview-view,
+.markdown-rendered,
+.cm-editor,
+.cm-content,
+.markdown-source-view {
+	color: var(--dishonored-bone);
+	font-family: var(--dishonored-read);
+	font-weight: 400;
+	font-synthesis: none;
+	letter-spacing: normal;
+	text-transform: none;
+	text-shadow: none;
+	animation: none;
+}
+
+body .markdown-source-view.mod-cm6 .cm-content .cm-line,
+.markdown-preview-view p,
+.markdown-rendered p,
+.markdown-preview-view li,
+.markdown-rendered li,
+.markdown-preview-view ul,
+.markdown-rendered ul,
+.markdown-preview-view ol,
+.markdown-rendered ol {
+	font-family: var(--dishonored-read);
+	font-weight: 400;
+	font-synthesis: none;
+	letter-spacing: normal;
+	text-transform: none;
+}
+
+body .markdown-source-view.mod-cm6 .cm-content .cm-line :is(.cm-header, .cm-header-1, .cm-header-2, .cm-header-3, .cm-header-4, .cm-header-5, .cm-header-6),
+.markdown-preview-view :is(h1, h2, h3, h4, h5, h6),
+.markdown-rendered :is(h1, h2, h3, h4, h5, h6),
+.inline-title {
+	font-family: var(--dishonored-display);
+}
+
+.markdown-preview-view blockquote,
+.markdown-rendered blockquote,
+.cm-quote,
+.markdown-preview-view figcaption,
+.markdown-rendered figcaption,
+.metadata-property-value,
+.cm-comment {
+	color: var(--dishonored-faint);
+}
+
+body.dishonored-note-wash .workspace-leaf-content[data-type="markdown"] {
+	position: relative;
+	isolation: isolate;
+}
+
+body.dishonored-note-wash .workspace-leaf-content[data-type="markdown"]::before {
+	content: "";
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	height: 72%;
+	z-index: 0;
+	pointer-events: none;
+	background-image: var(--dishonored-camp-image);
+	background-size: cover;
+	background-position: center center;
+	background-repeat: no-repeat;
+	opacity: var(--dishonored-wash-opacity);
+	-webkit-mask-image: linear-gradient(to top, #000 22%, transparent 100%);
+	mask-image: linear-gradient(to top, #000 22%, transparent 100%);
+}
+
+body.dishonored-note-wash .workspace-leaf-content[data-type="markdown"] .view-content {
+	position: relative;
+	z-index: 1;
+	background: transparent;
+}
+
+body.dishonored-note-wash .markdown-source-view.mod-cm6 .cm-scroller,
+body.dishonored-note-wash .markdown-preview-view {
+	background-color: transparent;
+}
+
+.markdown-preview-view a,
+.markdown-rendered a,
+.cm-hmd-internal-link,
+.cm-link {
+	color: var(--dishonored-amber);
+	text-decoration: none;
+	box-shadow: inset 0 -1px 0 transparent;
+	transition: box-shadow 180ms ease, color 180ms ease;
+}
+
+.markdown-preview-view a:hover,
+.markdown-rendered a:hover,
+.cm-hmd-internal-link:hover {
+	color: #f2c98a;
+	box-shadow: inset 0 -1px 0 var(--dishonored-amber);
+}
+
+.markdown-preview-view img,
+.markdown-rendered img {
+	opacity: 0.88;
+	filter: saturate(0.82);
+	transition: opacity 180ms ease, filter 180ms ease;
+}
+
+.markdown-preview-view img:hover,
+.markdown-rendered img:hover {
+	opacity: 1;
+	filter: none;
+}
+
+.callout {
+	border-radius: 0;
+	border: 1px solid var(--dishonored-brass-soft);
+	background: rgba(12, 16, 14, 0.35);
+	box-shadow: inset 2px 0 0 var(--dishonored-brass);
+}
+
+.callout-title {
+	font-family: var(--dishonored-sign);
+	letter-spacing: 0.12em;
+}
+
+.callout-content {
+	color: var(--dishonored-bone);
+	animation: none;
+	text-shadow: none;
+}
+
+.metadata-container {
+	border: 1px solid var(--dishonored-brass-soft);
+	background: rgba(0, 0, 0, 0.16);
+	border-radius: 0;
+}
+
+.metadata-property-key {
+	font-family: var(--dishonored-sign);
+	letter-spacing: 0.08em;
+	font-size: 0.78em;
+	color: var(--dishonored-brass);
+}
+
+.menu,
+.suggestion-container,
+.notice,
+.prompt,
+.modal {
+	background: #161c19;
+	color: var(--dishonored-bone);
+	border: 1px solid var(--dishonored-brass-soft);
+	border-radius: 0;
+	box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+}
+
+.menu-item:hover,
+.suggestion-item.is-selected {
+	background: rgba(224, 160, 74, 0.14);
+	color: var(--dishonored-amber);
+}
+
+.vertical-tab-header,
+.vertical-tab-content,
+.modal-content {
+	background: var(--dishonored-ink-2);
+}
+
+button,
+.clickable-icon,
+select,
+input,
+textarea {
+	border-radius: 0;
+}
+
+button.mod-cta {
+	background: var(--dishonored-brass);
+	color: #16120c;
+}
+
+button.mod-cta:hover {
+	background: var(--dishonored-amber);
+}
+
+.workspace-leaf-content[data-type="graph"],
+.workspace-leaf-content[data-type="canvas"],
+.workspace-leaf-content[data-type="localgraph"] {
+	background: var(--dishonored-ink);
+}
+
+body:has(.workspace-leaf-resize-handle:hover) .workspace-leaf-resize-handle,
+body:has(.workspace-leaf-resize-handle:hover) .workspace-ribbon,
+body:has(.workspace-leaf-resize-handle:hover) .status-bar {
+	box-shadow: inset 0 0 0 1px rgba(224, 160, 74, 0.55);
+}
+
+::-webkit-scrollbar {
+	width: 10px;
+	height: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+	background: var(--dishonored-brass-soft);
+	border-radius: 0;
+}
+
+::-webkit-scrollbar-thumb:hover {
+	background: var(--dishonored-brass);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	body .nav-file-title-content,
+	body .nav-folder-title-content,
+	body .nav-file-title-content::before,
+	body .nav-folder-title-content::before {
+		animation: none;
+		transition: none;
+	}
+}
+
+body.still-air .nav-file-title-content,
+body.still-air .nav-folder-title-content,
+body.still-air .nav-file-title-content::before,
+body.still-air .nav-folder-title-content::before {
+	animation: none;
+	transition: none;
+}
+
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:nth-child(odd),
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:nth-child(even) {
+	font-family: "Dishonored Display", Vidaloka, Palatino, serif;
+	font-weight: 400;
+	font-synthesis: none;
+}
+
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:nth-child(1) {
+	transform: rotate(-2.4deg);
+}
+
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:nth-child(2) {
+	transform: rotate(1.6deg);
+}
+
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:nth-child(3) {
+	transform: rotate(-1.1deg);
+}
+
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:nth-child(4) {
+	transform: rotate(2.2deg);
+}
+
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:nth-child(5) {
+	transform: rotate(-1.8deg);
+}
+
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:nth-child(6) {
+	transform: rotate(1.2deg);
+}
+
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:nth-child(1):hover,
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:nth-child(1):focus-visible {
+	transform: rotate(-2.4deg) scale(1.08);
+}
+
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:nth-child(1):active,
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:nth-child(1).is-press {
+	transform: rotate(-2.4deg) scale(0.94);
+}
+
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:nth-child(2):hover,
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:nth-child(2):focus-visible {
+	transform: rotate(1.6deg) scale(1.08);
+}
+
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:nth-child(2):active,
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:nth-child(2).is-press {
+	transform: rotate(1.6deg) scale(0.94);
+}
+
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:nth-child(3):hover,
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:nth-child(3):focus-visible {
+	transform: rotate(-1.1deg) scale(1.08);
+}
+
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:nth-child(3):active,
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:nth-child(3).is-press {
+	transform: rotate(-1.1deg) scale(0.94);
+}
+
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:nth-child(4):hover,
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:nth-child(4):focus-visible {
+	transform: rotate(2.2deg) scale(1.08);
+}
+
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:nth-child(4):active,
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:nth-child(4).is-press {
+	transform: rotate(2.2deg) scale(0.94);
+}
+
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:nth-child(5):hover,
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:nth-child(5):focus-visible {
+	transform: rotate(-1.8deg) scale(1.08);
+}
+
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:nth-child(5):active,
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:nth-child(5).is-press {
+	transform: rotate(-1.8deg) scale(0.94);
+}
+
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:nth-child(6):hover,
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:nth-child(6):focus-visible {
+	transform: rotate(1.2deg) scale(1.08);
+}
+
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:nth-child(6):active,
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:nth-child(6).is-press {
+	transform: rotate(1.2deg) scale(0.94);
+}
+
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:hover,
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:focus-visible {
+	box-shadow: -0.42em 0 0 0 #a68448;
+}
+
+body .workspace-leaf-content[data-type="dishonored-dunwall"] .dishonored-ritual button.dishonored-word:focus-visible {
+	outline: 1px solid #6ec4ea;
+	outline-offset: 3px;
+}
+
+body .setting-item[data-id="dishonored-bone"] .pcr-button::after { background: var(--dishonored-bone); }
+body .setting-item[data-id="dishonored-brass"] .pcr-button::after { background: var(--dishonored-brass); }
+body .setting-item[data-id="dishonored-amber"] .pcr-button::after { background: var(--dishonored-amber); }
+body .setting-item[data-id="dishonored-ink"] .pcr-button::after { background: var(--dishonored-ink); }
