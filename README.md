@@ -64,3 +64,5 @@ The fonts, Vidaloka and Fjalla One, are embedded in theme.css and licensed under
 > [!WARNING]
 > **Disclaimer**
 > This is an unofficial, fan-made hobby project. The author made it because they love the game. It is not affiliated with or endorsed by the game's owners.
+
+<img src="https://hits.sh/github.com/abdullahhasan42/dishonored-dunwall-theme.svg" width="1" height="1" alt="" />
